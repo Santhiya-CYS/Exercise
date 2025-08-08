@@ -1,0 +1,58 @@
+  <style>
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: lightgreen;
+            font-family: Arial, sans-serif;
+        }
+
+        .login-box {
+            background-color: black;
+            padding: 40px;
+            border-radius: 10px;
+            width: 300px;
+            text-align: center;
+            color: white;
+        }
+
+        .login-box h2 {
+            margin-bottom: 30px;
+            color: white;
+        }
+
+        .login-box input[type="text"],
+        .login-box input[type="password"] {
+            width: 100%;
+            padding: 10px 0;
+            margin: 20px 0;
+            border: none;
+            border-bottom: 2px solid white;
+            background: transparent;
+            color: white;
+            font-size: 16px;
+            outline: none;
+        }
+
+        .login-box input::placeholder {
+            color: #ccc;
+        }
+
+        .login-box input[type="submit"] {
+            width: 100%;
+            padding: 10px;
+            background-color: #00ffaa;
+            border: none;
+            border-radius: 5px;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        .login-box input[type="submit"]:hover {
+            background-color: #00cc88;
+        }
+    </style>
